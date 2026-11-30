@@ -1,0 +1,27 @@
+type,name,value
+priority,Must-have,5
+priority,Should-have,3
+priority,Could-have,2
+priority,Nice-to-have,1
+answer,Not Available,0
+answer,Partial,0.5
+answer,Almost,0.8
+answer,Available,1
+department,Operating Room,8
+department,Physicians & Oncology,8
+department,Critical Care,7
+department,Emergency Department,7
+department,Nursing & Home Care,7
+department,RCM,7
+department,MRD & Medical Coding,6
+department,Maternity,6
+department,Pharmacy,6
+department,Blood Bank,5
+department,CDS & Extended Analytics,5
+department,General/ Technical Requirements,5
+department,Lab,5
+department,PAS & Patient Portal,5
+department,Radiology,5
+department,Infection Control,3
+department,Stewardship,3
+department,Social Workers,2

@@ -1,0 +1,166 @@
+{
+ "departments": [
+  {
+   "name": "Operating Room",
+   "weight": 8,
+   "functionCount": 37,
+   "subModules": [
+    "Operating Room"
+   ]
+  },
+  {
+   "name": "Physicians & Oncology",
+   "weight": 8,
+   "functionCount": 211,
+   "subModules": [
+    "Oncology",
+    "Physicians"
+   ]
+  },
+  {
+   "name": "Critical Care",
+   "weight": 7,
+   "functionCount": 53,
+   "subModules": [
+    "Critical Care"
+   ]
+  },
+  {
+   "name": "Emergency Department",
+   "weight": 7,
+   "functionCount": 42,
+   "subModules": [
+    "Emergency Department"
+   ]
+  },
+  {
+   "name": "Nursing & Home Care",
+   "weight": 7,
+   "functionCount": 93,
+   "subModules": [
+    "Home Care",
+    "Nursing"
+   ]
+  },
+  {
+   "name": "RCM",
+   "weight": 7,
+   "functionCount": 53,
+   "subModules": [
+    "RCM"
+   ]
+  },
+  {
+   "name": "MRD & Medical Coding",
+   "weight": 6,
+   "functionCount": 110,
+   "subModules": [
+    "MRD",
+    "Medical Coding"
+   ]
+  },
+  {
+   "name": "Maternity",
+   "weight": 6,
+   "functionCount": 45,
+   "subModules": [
+    "Maternity"
+   ]
+  },
+  {
+   "name": "Pharmacy",
+   "weight": 6,
+   "functionCount": 123,
+   "subModules": [
+    "Pharmacy"
+   ]
+  },
+  {
+   "name": "Blood Bank",
+   "weight": 5,
+   "functionCount": 40,
+   "subModules": [
+    "Blood Bank"
+   ]
+  },
+  {
+   "name": "CDS & Extended Analytics",
+   "weight": 5,
+   "functionCount": 52,
+   "subModules": [
+    "CDS",
+    "Extended Analytics"
+   ]
+  },
+  {
+   "name": "General/ Technical Requirements",
+   "weight": 5,
+   "functionCount": 18,
+   "subModules": [
+    "General/ Technical Requirements",
+    "OHS - Staff Health Program"
+   ]
+  },
+  {
+   "name": "Lab",
+   "weight": 5,
+   "functionCount": 268,
+   "subModules": [
+    "Lab"
+   ]
+  },
+  {
+   "name": "PAS & Patient Portal",
+   "weight": 5,
+   "functionCount": 276,
+   "subModules": [
+    "PAS",
+    "Patient Portal"
+   ]
+  },
+  {
+   "name": "Radiology",
+   "weight": 5,
+   "functionCount": 43,
+   "subModules": [
+    "Radiology"
+   ]
+  },
+  {
+   "name": "Infection Control",
+   "weight": 3,
+   "functionCount": 28,
+   "subModules": [
+    "Infection Control"
+   ]
+  },
+  {
+   "name": "Stewardship",
+   "weight": 3,
+   "functionCount": 29,
+   "subModules": [
+    "Stewardship"
+   ]
+  },
+  {
+   "name": "Social Workers",
+   "weight": 2,
+   "functionCount": 41,
+   "subModules": [
+    "Social Workers"
+   ]
+  }
+ ],
+ "priorityWeights": {
+  "Must-have": 5,
+  "Should-have": 3,
+  "Could-have": 2,
+  "Nice-to-have": 1
+ },
+ "answerScores": {
+  "Not Available": 0,
+  "Partial": 0.5,
+  "Almost": 0.8,
+  "Available": 1
+ }
+}
