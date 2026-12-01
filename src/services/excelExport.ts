@@ -58,9 +58,15 @@ export async function downloadWorkbook(spec: WorkbookSpec): Promise<string> {
       s.columns.forEach((col, i) => {
         if (col.kind !== 'score100' && col.kind !== 'ratio') return;
         const ref = `${colRef(i + 1)}${headerRow + 1}:${colRef(i + 1)}${headerRow + s.rows.length}`;
-        ws.addConditionalFormatting({ ref, rules: SCORE_RULES[col.kind].map((rule, k) => ({
+        // ws.addConditionalFormatting({ ref, rules: SCORE_RULES[col.kind].map((rule, k) => ({
+        //   type: 'cellIs' as const, priority: k + 1,
+        //   operator: rule.from !== null && rule.to !== null ? 'between' as const : rule.from !== null ? 'greaterThanOrEqual' as const : 'lessThan' as const,
+        //   formulae: rule.from !== null && rule.to !== null ? [rule.from, rule.to - 0.0001] : [rule.from ?? rule.to],
+        //   style: { fill: { type: 'pattern' as const, pattern: 'solid' as const, bgColor: { argb: argb(rule.tone[0]) } }, font: { color: { argb: argb(rule.tone[1]) } } },
+        // })) });
+                ws.addConditionalFormatting({ ref, rules: SCORE_RULES[col.kind].map((rule, k) => ({
           type: 'cellIs' as const, priority: k + 1,
-          operator: rule.from !== null && rule.to !== null ? 'between' as const : rule.from !== null ? 'greaterThanOrEqual' as const : 'lessThan' as const,
+          operator: (rule.from !== null && rule.to !== null ? 'between' : rule.from !== null ? 'greaterThanOrEqual' : 'lessThan') as 'between',
           formulae: rule.from !== null && rule.to !== null ? [rule.from, rule.to - 0.0001] : [rule.from ?? rule.to],
           style: { fill: { type: 'pattern' as const, pattern: 'solid' as const, bgColor: { argb: argb(rule.tone[0]) } }, font: { color: { argb: argb(rule.tone[1]) } } },
         })) });
